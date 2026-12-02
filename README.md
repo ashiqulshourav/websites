@@ -10,7 +10,7 @@ Here a list of websites which I build from scratch & working on some websites. D
 5. [AYG Maintenance](https://aygmaintenance.com/)
 6. [Brokertarieven](https://brokertarieven.nl)
 7. [compareallbrokers](https://compareallbrokers.com/nl)
-8. [brokerdata](https://brokerdata.tech)
+8. [BrokerData](https://ashiqulshourav.github.io/BrokerData/)
 9. [Me](https://ashiqulshourav.github.io/me/)
 10. [Conset](https://ashiqulshourav.github.io/BrilliantDotConset/)
 11. [Word Wav](https://ashiqulshourav.github.io/Word-Wav/)
@@ -23,4 +23,3 @@ Here a list of websites which I build from scratch & working on some websites. D
 18. [Holy quran International Academy - Academy](https://ashiqulshourav.github.io/HQUA/)
 19. [Binary Tree](https://ashiqulshourav.github.io/binary/)
 20. [ThuisBorg](https://ashiqulshourav.github.io/ThuisBorg/)
-21. [BrokerData](https://ashiqulshourav.github.io/BrokerData/)
