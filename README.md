@@ -1,7 +1,6 @@
 # websites
 Here a list of websites which I build from scratch & working on some websites. Do you wanna see my skill? please visit the following websites. 
 
-Most Important - vue js & typescript, elementplus
 0. [Back Stage](https://github.com/ashiqulshourav/back-stage) 
 1. [Madok](https://madok.devnotation.com/)
 1. [Legal Claim Assistant](https://legalclaimassistant.com/)
